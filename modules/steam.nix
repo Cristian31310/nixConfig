@@ -22,7 +22,7 @@
         gamescopeSession.enable = config.steam.enableGamesScope;
         package = pkgs.steam.override {
           withPrimus = true;
-          extraPkgs = pkgs: [bumblebee glxinfo];
+          extraPkgs = pkgs: [ pkgs.bumblebee pkgs.glxinfo ];
         };
       };
     };
