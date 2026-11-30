@@ -47,13 +47,13 @@
     inputs.firefox.packages.${pkgs.stdenv.hostPlatform.system}.firefox-nightly-bin
     figma-linux
     alejandra
-    (lutris.override {
-      extraLibraries = pkgs: [];
-      extraPkgs = pkgs: [
-        pkgs.winetricks
-        pkgs.gamemode
-      ];
-    })
+    # (lutris.override {
+    #   extraLibraries = pkgs: [];
+    #   extraPkgs = pkgs: [
+    #     pkgs.winetricks
+    #     pkgs.gamemode
+    #   ];
+    # })
     kdePackages. dolphin
     kdePackages.kio # needed since 25.11
     kdePackages.kio-fuse #to mount remote filesystems via FUSE
@@ -63,7 +63,7 @@
     bat
     impala
     swaylock
-    mangohud
+    # mangohud
     gnome-themes-extra
     python3
     cargo

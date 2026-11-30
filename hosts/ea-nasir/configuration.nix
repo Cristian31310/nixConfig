@@ -4,10 +4,9 @@
   inputs,
   lib,
   ...
-}:
-let EDITOR = "nvim";
-in
-{
+}: let
+  EDITOR = "nvim";
+in {
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
@@ -64,8 +63,12 @@ in
     packages = with pkgs; [];
   };
 
-  users = {
+  home-manager = {
+    useGlobalPkgs = true;
+    extraSpecialArgs = {inherit inputs;};
+    users = {
       "eanasir" = import ./home.nix;
+    };
   };
   users.extraGroups.vboxusers.members = ["ea-nasir"];
 

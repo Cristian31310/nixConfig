@@ -1,11 +1,12 @@
-{ config, pkgs, ... }:
-
 {
+  config,
+  pkgs,
+  ...
+}: {
   # Home Manager needs a bit of information about you and the paths it should
   # manage.
   home.username = "eanasir";
   home.homeDirectory = "/home/eanasir";
-
   # This value determines the Home Manager release that your configuration is
   # compatible with. This helps avoid breakage when a new Home Manager release
   # introduces backwards incompatible changes.
@@ -17,6 +18,16 @@
 
   # The home.packages option allows you to install Nix packages into your
   # environment.
+  programs = {
+    lutris = {
+      enable = true;
+      extraPackages = with pkgs; [
+        mangohud
+        winetricks
+        gamemode
+      ];
+    };
+  };
   home.packages = [
     # # Adds the 'hello' command to your environment. It prints a friendly
     # # "Hello, world!" when run.
