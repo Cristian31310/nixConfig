@@ -5,6 +5,11 @@
     zen-browser.url = "github:0xc000022070/zen-browser-flake";
     firefox.url = "github:nix-community/flake-firefox-nightly";
     firefox.inputs.nixpkgs.follows = "nixpkgs";
+
+    home-manager = {
+       url = "github:nix-community/home-manager";
+       inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = {
@@ -19,6 +24,7 @@
       specialArgs = {inherit inputs;};
       modules = [
         ./hosts/ea-nasir/configuration.nix
+        inputs.home-manager.nixosModules.default
       ];
     };
   };

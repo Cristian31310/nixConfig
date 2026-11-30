@@ -50,7 +50,8 @@
     (lutris.override {
       extraLibraries = pkgs: [];
       extraPkgs = pkgs: [
-        gamemode
+        pkgs.winetricks
+        pkgs.gamemode
       ];
     })
     kdePackages. dolphin
@@ -68,6 +69,7 @@
     cargo
     _7zz
     _7zz-rar
+    mpv
   ];
 
   programs.hyprland = {

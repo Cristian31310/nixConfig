@@ -12,10 +12,11 @@ in
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
     ../../modules/modules.nix
+    inputs.home-manager.nixosModules.default
   ];
 
   nvidia.enable = true;
-  nvidia.open = true;
+  nvidia.open = false;
 
   bluetooth.enable = true;
 
