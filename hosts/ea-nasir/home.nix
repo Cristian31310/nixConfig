@@ -3,7 +3,7 @@
   pkgs,
   ...
 }: {
-  importns = [
+  imports = [
     ../../modules/home/programs.nix
   ];
   # Home Manager needs a bit of information about you and the paths it should
@@ -11,8 +11,10 @@
   home.username = "eanasir";
   home.homeDirectory = "/home/eanasir";
 
-  programs.enable = true;
-  programs.lutris.enable = true;
+  programs-home = {
+    enable = true;
+    lutris.enable = true;
+  };
   # This value determines the Home Manager release that your configuration is
   # compatible with. This helps avoid breakage when a new Home Manager release
   # introduces backwards incompatible changes.

@@ -6,18 +6,19 @@
   ...
 }: {
   options = {
-    lutris = {
-      enable = lib.mkEnableOption "Enable Lutris";
-    };
-    programs = {
+    programs-home = {
       enable = lib.mkEnableOption "Enable Apps";
+      lutris = {
+        enable = lib.mkEnableOption "Enable Lutris";
+      };
     };
+
   };
 
-  config = lib.mkIf config.programs.enable {
+  config = lib.mkIf config.programs-home.enable {
     programs = {
       lutris = {
-        enable = config.lutris.enable;
+        enable = config.programs-home.lutris.enable;
         extraPackages = with pkgs; [
           mangohud
           winetricks
