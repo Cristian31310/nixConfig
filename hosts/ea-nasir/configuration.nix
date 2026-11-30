@@ -19,7 +19,6 @@ in
   nvidia.open = false;
 
   bluetooth.enable = true;
-
   steam.enable = true;
   users.users.eve.isNormalUser = true;
 
@@ -65,6 +64,9 @@ in
     packages = with pkgs; [];
   };
 
+  users = {
+      "eanasir" = import ./home.nix;
+  };
   users.extraGroups.vboxusers.members = ["ea-nasir"];
 
   users.extraUsers.eanasir = {
