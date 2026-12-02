@@ -15,10 +15,6 @@
     programs = {
       yazi = {
         enable = true;
-        # Aquí puedes definir tu configuración
-        # plugins = {
-        #   inherit (pkgs.yaziPlugins) mount;
-        # };
         settings = {
         };
 

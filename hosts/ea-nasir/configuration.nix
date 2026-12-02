@@ -17,8 +17,13 @@ in {
   nvidia.enable = true;
   nvidia.open = false;
 
+  gaming = {
+    enable = true;
+    steam.enable = true;
+    gamemode.enable = true;
+  };
+
   bluetooth.enable = true;
-  steam.enable = true;
   users.users.eve.isNormalUser = true;
 
   # Bootloader.

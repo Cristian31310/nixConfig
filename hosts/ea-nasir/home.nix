@@ -6,7 +6,7 @@
   ...
 }: {
   imports = [
-    ../../modules/home/programs.nix
+    ../../modules/home/gaming.nix
     ../../modules/home/yazi.nix
     ../../modules/git.nix
   ];
@@ -14,7 +14,7 @@
   home.username = "eanasir";
   home.homeDirectory = "/home/eanasir";
 
-  programs-home = {
+  gaming = {
     enable = true;
     lutris.enable = true;
   };
