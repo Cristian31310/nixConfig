@@ -65,6 +65,7 @@ in {
 
   home-manager = {
     useGlobalPkgs = true;
+    backupFileExtension = "backup";
     extraSpecialArgs = {inherit inputs;};
     users = {
       "eanasir" = import ./home.nix;
