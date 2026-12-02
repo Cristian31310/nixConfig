@@ -30,7 +30,7 @@
     lemurs
     pavucontrol
     wofi
-    # discord
+    discord
     # obsidian
     hyprshot
     vesktop

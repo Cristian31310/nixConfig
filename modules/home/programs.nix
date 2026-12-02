@@ -12,7 +12,6 @@
         enable = lib.mkEnableOption "Enable Lutris";
       };
     };
-
   };
 
   config = lib.mkIf config.programs-home.enable {
