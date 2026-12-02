@@ -15,7 +15,6 @@
       withUWSM = true;
       xwayland.enable = true;
     };
-    # java.enable = true;
     fish = {
       enable = true;
       interactiveShellInit = ''set -g fish_greeting "" '';
@@ -25,19 +24,19 @@
     };
     gamemode.enable = true;
     nix-ld.enable = true;
-    yazi = {
-      enable = true;
-      # Aquí puedes definir tu configuración
-      plugins = {
-        inherit (pkgs.yaziPlugins) mount;
-      };
-      settings = {
-        keymap = lib.importTOML ./../yazi/keymap.toml;
-      };
-      package = pkgs.yazi.override {
-        _7zz = pkgs._7zz-rar;
-      };
-    };
+    # yazi = {
+    #   enable = true;
+    #   # Aquí puedes definir tu configuración
+    #   plugins = {
+    #     inherit (pkgs.yaziPlugins) mount;
+    #   };
+    #   settings = {
+    #     keymap = lib.importTOML ./../yazi/keymap.toml;
+    #   };
+    #   package = pkgs.yazi.override {
+    #     _7zz = pkgs._7zz-rar;
+    #   };
+    # };
 
     neovim = {
       enable = true;
@@ -47,25 +46,5 @@
     };
 
     niri.enable = true;
-
-    # obs-studio = {
-    #    enable = true;
-    #
-    #    # optional Nvidia hardware acceleration
-    #    package = (
-    #     pkgs.obs-studio.override {
-    #       cudaSupport = true;
-    #     }
-    #   );
-    #
-    #    plugins = with pkgs.obs-studio-plugins; [
-    #      wlrobs
-    #      obs-backgroundremoval
-    #      obs-pipewire-audio-capture
-    #      obs-vaapi #optional AMD hardware acceleration
-    #      obs-gstreamer
-    #      obs-vkcapture
-    #   ];
-    # };
   };
 }

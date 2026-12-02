@@ -1,10 +1,13 @@
 {
   config,
   pkgs,
+  lib,
+  cfg,
   ...
 }: {
   imports = [
     ../../modules/home/programs.nix
+    ../../modules/home/yazi.nix
     ../../modules/git.nix
   ];
 
@@ -17,6 +20,7 @@
   };
 
   git.enable = true;
+  yazi.enable = true;
 
   home.stateVersion = "26.05"; # Please read the comment before changing.
 
@@ -30,6 +34,8 @@
   home.sessionVariables = {
     # EDITOR = "emacs";
   };
-
+  # config = lib.mkIf (cfg.enable && !config.submoduleSupport.enable) {
+  #   home.packages = [cfg.package];
+  # };
   programs.home-manager.enable = true;
 }
