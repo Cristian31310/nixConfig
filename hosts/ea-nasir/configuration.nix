@@ -41,7 +41,7 @@ in {
   # Enable networking
   networking.networkmanager.enable = true;
 
-  networking.firewall.allowedTCPPorts = [5501 8080 3307 80];
+  networking.firewall.allowedTCPPorts = [5501 5173 8080 3307 80];
   # Set your time zone.
   time.timeZone = "Europe/Madrid";
 

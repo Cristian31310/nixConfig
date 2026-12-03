@@ -10,8 +10,8 @@
     ./security.nix
     ./servicios.nix
     ./themes.nix
-    ./nvidia.nix
-    ./bluetooth.nix
+    ./hardware/nvidia.nix
+    ./hardware/bluetooth.nix
     ./gaming.nix
   ];
 }
