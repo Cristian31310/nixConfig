@@ -9,6 +9,7 @@
     ../../modules/home/gaming.nix
     ../../modules/home/yazi.nix
     ../../modules/git.nix
+    ../../modules/home/nvim.nix
   ];
 
   home.username = "eanasir";
@@ -21,6 +22,7 @@
 
   git.enable = true;
   yazi.enable = true;
+  neovim.enable = false;
 
   home.stateVersion = "26.05"; # Please read the comment before changing.
 

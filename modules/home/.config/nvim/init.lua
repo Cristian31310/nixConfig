@@ -1,0 +1,1 @@
+/nix/store/bgcrb2175jczvl8vmacmgaxa7r5560fs-home-manager-files/.config/nvim/init.lua

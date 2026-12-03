@@ -33,7 +33,5 @@
       # Optical Drive access for K3b
       KERNEL=="sr[0-9]*", GROUP="cdrom", MODE="0660"
     '';
-
-    blueman.enable = true;
   };
 }

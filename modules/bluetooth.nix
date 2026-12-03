@@ -7,6 +7,11 @@
   options = {
     bluetooth = {
       enable = lib.mkEnableOption "Enable bluetooth";
+      blueman.enable = lib.mkOption {
+        type = lib.types.bool;
+        default = true;
+        description = "Enable Blueman";
+      };
     };
   };
 
@@ -28,5 +33,7 @@
         };
       };
     };
+
+    services.blueman.enable = config.bluetooth.blueman.enable;
   };
 }
