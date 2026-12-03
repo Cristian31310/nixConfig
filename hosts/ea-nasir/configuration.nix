@@ -25,7 +25,7 @@ in {
 
   bluetooth.enable = true;
 
-  nvim.enable = true; 
+  nvim.enable = false; 
   users.users.eve.isNormalUser = true;
 
   # Bootloader.
