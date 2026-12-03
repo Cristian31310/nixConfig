@@ -24,13 +24,6 @@
     };
     nix-ld.enable = true;
 
-    neovim = {
-      enable = true;
-      defaultEditor = true;
-      vimAlias = true;
-      viAlias = true;
-    };
-
     niri.enable = true;
   };
 }
