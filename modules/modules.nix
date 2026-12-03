@@ -13,6 +13,5 @@
     ./hardware/nvidia.nix
     ./hardware/bluetooth.nix
     ./gaming.nix
-    ./nvim.nix
   ];
 }
