@@ -14,6 +14,7 @@ in {
     inputs.home-manager.nixosModules.default
   ];
 
+  # Gaming
   nvidia.enable = true;
   nvidia.open = false;
 
@@ -23,10 +24,14 @@ in {
     gamemode.enable = true;
   };
 
+  # Bluetooth
   bluetooth.enable = true;
 
   nvim.enable = true; 
-  users.users.eve.isNormalUser = true;
+
+  # VirtualBox
+  vbox.enable = true;
+  # users.users.eve.isNormalUser = true;
 
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
@@ -36,14 +41,15 @@ in {
     DefaultLimitNOFILE = 524288;
   };
 
+  # Networking, Internet, Network
   networking.hostName = "ea-nasir"; # Define your hostname.
-  virtualisation.virtualbox.host.enable = true;
   networking.useDHCP = lib.mkDefault true;
   services.openssh.enable = true;
   # Enable networking
   networking.networkmanager.enable = true;
 
-  networking.firewall.allowedTCPPorts = [5501 8080 3307 80];
+  networking.firewall.allowedTCPPorts = [5501 5173 8080 3307 80];
+
   # Set your time zone.
   time.timeZone = "Europe/Madrid";
 
@@ -63,6 +69,7 @@ in {
   };
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
+  # Users, Usuario, Usuarios, Groups, Grupos
   users.users.eanasir = {
     isNormalUser = true;
     description = "ea-nasir";
@@ -70,6 +77,11 @@ in {
     packages = with pkgs; [];
   };
 
+  users.extraUsers.eanasir = {
+    shell = pkgs.fish;
+  };
+  
+  # Home Manager
   home-manager = {
     useGlobalPkgs = true;
     backupFileExtension = "backup";
@@ -78,13 +90,10 @@ in {
       "eanasir" = import ./home.nix;
     };
   };
-  users.extraGroups.vboxusers.members = ["ea-nasir"];
 
-  users.extraUsers.eanasir = {
-    shell = pkgs.fish;
-  };
   # Allow unfree packages
 
+  # Docker
   virtualisation.docker = {
     enable = true;
   };
