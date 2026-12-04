@@ -22,7 +22,7 @@
 
   git.enable = true;
   yazi.enable = true;
-  neovim.enable = true;
+  neovim.enable = false;
 
   home.stateVersion = "26.05"; # Please read the comment before changing.
 
