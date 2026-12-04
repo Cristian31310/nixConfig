@@ -6,10 +6,7 @@
   ...
 }: {
   imports = [
-    ../../modules/home/gaming.nix
-    ../../modules/home/yazi.nix
-    ../../modules/git.nix
-    ../../modules/home/nvim.nix
+    ../../modules/home/home-modules.nix
   ];
 
   home.username = "eanasir";

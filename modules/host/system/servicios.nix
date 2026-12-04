@@ -5,6 +5,7 @@
   ...
 }: {
   services = {
+    # Keyboard
     xserver = {
       xkb = {
         layout = "es";
@@ -12,22 +13,14 @@
       };
     };
 
-    pipewire = {
-      enable = true;
-      alsa.enable = true;
-      alsa.support32Bit = true;
-      pulse.enable = true;
-      wireplumber.enable = true;
-      jack.enable = true;
-    };
-
-    pulseaudio.enable = false; # Use Pipewire, the modern sound subsystem
-    udisks2.enable = true;
-
+    #Flatpack
     flatpak.enable = true;
 
+    # DisplayManager, Session Manager
     displayManager.lemurs.enable = true;
 
+    # Discos, CDs, cds
+    udisks2.enable = true;
     udev.enable = true;
     udev.extraRules = ''
       # Optical Drive access for K3b

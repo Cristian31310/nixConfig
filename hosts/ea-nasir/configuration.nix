@@ -10,8 +10,7 @@ in {
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
-    ../../modules/modules.nix
-    inputs.home-manager.nixosModules.default
+    ../../modules/host/modules.nix
   ];
 
   # Gaming
@@ -27,11 +26,17 @@ in {
   # Bluetooth
   bluetooth.enable = true;
 
-  neovim.enable = true; 
+  # Nvim, Neovim
+  neovim.enable = true;
 
   # VirtualBox
   vbox.enable = true;
   # users.users.eve.isNormalUser = true;
+  # Audio
+  audio = {
+    enable = true;
+    pipewire.enable = true;
+  };
 
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
@@ -80,7 +85,7 @@ in {
   users.extraUsers.eanasir = {
     shell = pkgs.fish;
   };
-  
+
   # Home Manager
   home-manager = {
     useGlobalPkgs = true;
