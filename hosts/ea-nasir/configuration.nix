@@ -27,7 +27,7 @@ in {
   # Bluetooth
   bluetooth.enable = true;
 
-  nvim.enable = true; 
+  neovim.enable = true; 
 
   # VirtualBox
   vbox.enable = true;

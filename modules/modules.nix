@@ -14,5 +14,6 @@
     ./hardware/bluetooth.nix
     ./gaming.nix
     ./virtualBox.nix
+    ./nvim.nix
   ];
 }
