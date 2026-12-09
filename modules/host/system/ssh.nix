@@ -17,13 +17,13 @@
       openssh = {
         enable = true;
         openFirewall = true;
-        # settings = {
+        settings = {
         #   PasswordAutentification = false;
         #   KbdInteractiveAutentification = false;
         #   PermitRootLogin = "no";
-        #   AllowUsers = ["eanasir"];
+          AllowUsers = ["eanasir"];
         #   MaxAuthTries = 84938493;
-        # };
+        };
       };
     };
   };
