@@ -60,8 +60,8 @@
     gnome-themes-extra
     python3
     cargo
-    _7zz
-    _7zz-rar
+    # _7zz
+    # _7zz-rar
     mpv
   ];
 

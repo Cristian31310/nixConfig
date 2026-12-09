@@ -43,7 +43,7 @@
   desktopsManagers = {
     enable = true;
     hyprland.enable = true;
-    niri.enable = true;
+    niri.enable = false;
   };
 
   displayManagers = {
