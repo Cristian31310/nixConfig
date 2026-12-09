@@ -16,7 +16,7 @@
       hostName = "ea-nasir";
       useDHCP = lib.mkDefault true;
       networkmanager.enable = true;
-      firewall.allowedTCPPorts = [5501 5173 8080 3307 80];
+      firewall.allowedTCPPorts = [5501 5173 8080 3307 80 22];
       # networking.firewall.allowedUDPPorts = [ ... ];
       # networking.firewall.enable = false;
     };

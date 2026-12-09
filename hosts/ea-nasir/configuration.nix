@@ -40,8 +40,7 @@ in {
     pipewire.enable = true;
   };
   cds.enable = true;
-  
-  desktopsManagers.enable = true;
+
   desktopsManagers = {
     enable = true;
     hyprland.enable = true;
@@ -85,16 +84,6 @@ in {
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
   # Users, Usuario, Usuarios, Groups, Grupos
-  users.users.eanasir = {
-    isNormalUser = true;
-    description = "ea-nasir";
-    extraGroups = ["networkmanager" "wheel" "docker" "seat" "audio" "cdrom"];
-    packages = with pkgs; [];
-  };
-
-  users.extraUsers.eanasir = {
-    shell = pkgs.fish;
-  };
 
   # Home Manager
   home-manager = {

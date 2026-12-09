@@ -10,11 +10,11 @@
       enable = true;
       enableBashIntegration = true;
     };
-    hyprland = {
-      enable = true;
-      withUWSM = true;
-      xwayland.enable = true;
-    };
+    # hyprland = {
+    #   enable = true;
+    #   withUWSM = true;
+    #   xwayland.enable = true;
+    # };
     fish = {
       enable = true;
       interactiveShellInit = ''set -g fish_greeting "" '';
@@ -24,6 +24,6 @@
     };
     nix-ld.enable = true;
 
-    niri.enable = true;
+    # niri.enable = true;
   };
 }
