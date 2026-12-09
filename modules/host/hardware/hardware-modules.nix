@@ -7,7 +7,7 @@
   imports = [
     ./audio.nix
     ./bluetooth.nix
-    # ./cds.nix
+    ./cds.nix
     ./nvidia.nix
   ];
 }

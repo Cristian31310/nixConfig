@@ -14,8 +14,10 @@ in {
   ];
 
   # Gaming
-  nvidia.enable = true;
-  nvidia.open = false;
+  nvidia = {
+    enable = true;
+    open = false;
+  };
 
   gaming = {
     enable = true;
@@ -37,7 +39,21 @@ in {
     enable = true;
     pipewire.enable = true;
   };
+  cds.enable = true;
+  
+  desktopsManagers.enable = true;
+  desktopsManagers = {
+    enable = true;
+    hyprland.enable = true;
+    niri.enable = true;
+  };
 
+  displayManagers = {
+    enable = true;
+    lemurs.enable = true;
+  };
+
+  networking.enable = true;
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
@@ -47,14 +63,8 @@ in {
   };
 
   # Networking, Internet, Network
-  networking.hostName = "ea-nasir"; # Define your hostname.
-  networking.useDHCP = lib.mkDefault true;
   services.openssh.enable = true;
   # Enable networking
-  networking.networkmanager.enable = true;
-
-  networking.firewall.allowedTCPPorts = [5501 5173 8080 3307 80];
-
   # Set your time zone.
   time.timeZone = "Europe/Madrid";
 
@@ -123,9 +133,7 @@ in {
   # services.openssh.enable = true;
 
   # Open ports in the firewall.
-  # networking.firewall.allowedUDPPorts = [ ... ];
   # Or disable the firewall altogether.
-  # networking.firewall.enable = false;
 
   # Enable flakes
   nix.settings.experimental-features = ["nix-command" "flakes"];
