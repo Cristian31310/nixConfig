@@ -12,5 +12,6 @@
     ./servicios.nix
     ./users.nix
     ./conf.nix
+    ./ssh.nix
   ];
 }

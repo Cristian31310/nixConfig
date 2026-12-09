@@ -43,7 +43,7 @@
   desktopsManagers = {
     enable = true;
     hyprland.enable = true;
-    niri.enable = false;
+    niri.enable = true;
   };
 
   displayManagers = {
@@ -52,7 +52,8 @@
   };
 
   networking.enable = true;
-
+  
+  ssh.enable = true;
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
