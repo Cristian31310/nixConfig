@@ -10,6 +10,7 @@
     ./networking.nix
     ./security.nix
     ./servicios.nix
-    # ./users.nix
+    ./users.nix
+    ./conf.nix
   ];
 }

@@ -14,9 +14,10 @@
     };
 
     #Flatpack
-    flatpak.enable = true;
 
     # DisplayManager, Session Manager
+
+    openssh.enable = true;
 
     # Discos, CDs, cds
     udisks2.enable = true;

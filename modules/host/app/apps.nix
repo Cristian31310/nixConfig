@@ -8,6 +8,7 @@
 
   # List packages installed in system profile. To search, run:
   # $ nix search wget
+  services.flatpak.enable = true;
   programs.k3b.enable = true;
   nixpkgs.config.allowUnfree = true;
   environment.systemPackages = with pkgs; [
@@ -62,6 +63,10 @@
     _7zz
     _7zz-rar
     mpv
+  ];
+
+  nixpkgs.config.permittedInsecurePackages = [
+    "pnpm-10.29.2"
   ];
 
   programs.hyprland = {

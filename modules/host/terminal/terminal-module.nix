@@ -5,8 +5,8 @@
   ...
 }: {
   imports = [
-    # ./envVabiables.nix
+    ./envVabiables.nix
     # ./kitty.nix
-    # ./shell.nix
+    ./shell.nix
   ];
 }
