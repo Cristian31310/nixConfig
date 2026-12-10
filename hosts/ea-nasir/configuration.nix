@@ -52,7 +52,7 @@
   };
 
   networking.enable = true;
-  
+
   ssh.enable = true;
   # Bootloader.
   boot.loader.systemd-boot.enable = true;

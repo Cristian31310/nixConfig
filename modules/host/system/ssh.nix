@@ -18,11 +18,11 @@
         enable = true;
         openFirewall = true;
         settings = {
-        #   PasswordAutentification = false;
-        #   KbdInteractiveAutentification = false;
-        #   PermitRootLogin = "no";
+          #   PasswordAutentification = false;
+          #   KbdInteractiveAutentification = false;
+          #   PermitRootLogin = "no";
           AllowUsers = ["eanasir"];
-        #   MaxAuthTries = 84938493;
+          #   MaxAuthTries = 84938493;
         };
       };
     };
