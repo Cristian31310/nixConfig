@@ -21,6 +21,7 @@
       guest = {
         enable = true;
         dragAndDrop = true;
+        clipboard = true;
       };
     };
     users.extraGroups.vboxusers.members = ["ea-nasir" "root"];
