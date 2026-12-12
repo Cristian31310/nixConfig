@@ -1,0 +1,5 @@
+return {
+  {
+    "nolleh/sqlflick.nvim",
+  },
+}
