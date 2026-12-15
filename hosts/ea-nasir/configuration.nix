@@ -58,8 +58,8 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  users.enable = true;
-
+  users.enable = false;
+  noctalia.enable = true;
   # Home Manager
   home-manager = {
     useGlobalPkgs = true;

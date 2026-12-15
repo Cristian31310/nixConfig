@@ -13,5 +13,6 @@
     ./users.nix
     ./conf.nix
     ./ssh.nix
+    ./noctalia.nix
   ];
 }
